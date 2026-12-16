@@ -4,12 +4,12 @@ Showcase of my module are below
 
 Staff page:
 
+https://github.com/user-attachments/assets/9dad5c0b-de97-4d60-850a-3e374f990398
 
-https://github.com/user-attachments/assets/77f497e2-ca2a-4300-9d8a-59c7803a9d29
+
 
 
 Admin Page:
 
-
-https://github.com/user-attachments/assets/cf8a96be-88f1-4687-a306-b051317a6db9
+https://github.com/user-attachments/assets/c8f435d5-5327-4fbc-bfef-ba29b239c6a5
 
